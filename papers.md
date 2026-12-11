@@ -15,6 +15,8 @@ tags = ["業績", "数学", "統計", "論文", "大阪大学"] # ← 関連性�
 
 # Talks
 
+* K. Akita, et al. "Title TBD," *ANZIAM 2027*, Auckland, New Zealand, February 2–5, 2027 (Scheduled).
+
 * 秋田康輔．[観測演算子を未知とするデータ同化問題への検討](https://sites.google.com/view/da-for-solid-earth)．第3回固体地球科学データ同化/データ駆動型地球科学に関する研究会，2022年3月23日．
 
 * 秋田康輔，宮武勇登，降籏大介．[観測演算子を未知とする条件下での機械学習を活用したデータ同化推定とその評価](https://www.mathsoc.jp/section/appliedmath/CAM/2021/timetable.pdf)，2021年度応用数学合同研究集会，2021年12月18日．

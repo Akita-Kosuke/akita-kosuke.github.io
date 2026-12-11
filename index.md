@@ -28,12 +28,15 @@ Background in applied mathematics with research interests in statistics and info
 
 # E-mail
 
-* akita[at]cas.cmc.osaka-u.ac.jp
-* k-akita[at]ist.osaka-u.ac.jp
+1.  akita[at]cas.cmc.osaka-u.ac.jp
+1.  k-akita[at]ist.osaka-u.ac.jp
 
 # Address
 
-* ???
+1. D3 Center, The University of Osaka, 1-32 Machikaneyama, Toyonaka-shi, Osaka 560-0043,
+Japan.
+2. Graduate School of Information Science and Technology, Osaka University, 1-5 Yamadaoka,
+Suita-shi, Osaka 565-0871, Japan.
 
 # CiNii Research ID（CRID）
 
