@@ -33,12 +33,8 @@ Background in applied mathematics with research interests in statistics and info
 
 # Address
 
-1. D3 Center, The University of Osaka, 1-32 Machikaneyama, Toyonaka-shi, Osaka 560-0043, Japan.
-2. Graduate School of Information Science and Technology, Osaka University, 1-5 Yamadaoka, Suita-shi, Osaka 565-0871, Japan.
-
-# CiNii Research ID（CRID）
-
-[https://cir.nii.ac.jp/crid/1410012014701840256](https://cir.nii.ac.jp/crid/1410012014701840256)
+1. D3 Center, The University of Osaka, 1-32 Machikaneyama, Toyonaka-shi, Osaka 560-0043, Japan
+2. Graduate School of Information Science and Technology, The University of Osaka, 1-5 Yamadaoka, Suita-shi, Osaka 565-0871, Japan
 
 # Keywords（キーワード）
 

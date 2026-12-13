@@ -32,12 +32,3 @@ tags = ["業績", "数学", "統計", "論文", "大阪大学"] # ← 関連性�
 * 秋田康輔，宮武勇登，降籏大介．[観測演算子の推測に深層学習を用いるデータ同化推定](https://conference.wdc-jp.com/jsiam/2021/program/program_flash.html#U+S8muWgtA==:~:text=%E2%98%86%E8%A6%B3%E6%B8%AC%E6%BC%94%E7%AE%97%E5%AD%90%E3%81%AE%E6%8E%A8%E6%B8%AC%E3%81%AB%E6%B7%B1%E5%B1%A4%E5%AD%A6%E7%BF%92%E3%82%92%E7%94%A8%E3%81%84%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E5%90%8C%E5%8C%96%E6%8E%A8%E5%AE%9A)．2021年度日本応用数理学会年会，2021年9月8日．
 
 * 秋田康輔，宮武勇登，降籏大介．[深層学習を用いてモデルの不確かさを考慮するデータ同化手法の提案](http://wakate.jsiam.org/?p=25#:~:text=13%3A30%20%E2%80%94%2013%3A45%E3%80%80%E2%97%8B%E7%A7%8B%E7%94%B0%E5%BA%B7%E8%BC%94%EF%BC%88%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%EF%BC%89%EF%BC%8C%E5%AE%AE%E6%AD%A6%E5%8B%87%E7%99%BB%EF%BC%88%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%EF%BC%89%EF%BC%8C%E9%99%8D%E7%B1%8F%E5%A4%A7%E4%BB%8B%EF%BC%88%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%EF%BC%89)．第6回学生研究発表会（日本応用数理学会・若手の会），2021年3月8日．
-
-
-
-
-
-
-
-
-
